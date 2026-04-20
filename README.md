@@ -2,6 +2,8 @@
 
 A visual, drag-and-drop HR workflow prototyping tool built for the Tredence Analytics Full-Stack Engineering Internship case study.
 
+![Preview](public/preview.png)
+
 ---
 
 ## 🚀 Getting Started
